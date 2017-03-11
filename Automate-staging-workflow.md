@@ -1,6 +1,10 @@
+- converge the `adi` and `select` code
+- automate all steps of the staging workflow with the exception of human troubleshooting
+- speed up the time to accept for requests
+
 # Project
 
-Track issues and pull requests in the github project: [Automate staging workflow](openSUSE/osc-plugin-factory/projects/1). The project is organized into categories rather than workflow steps that are sorted newest to oldest to provide an overview of what has been done and what remains to be done.
+Track issues and pull requests in the github project: [Automate staging workflow](/openSUSE/osc-plugin-factory/projects/1). The project is organized into categories rather than workflow steps that are sorted newest to oldest to provide an overview of what has been done and what remains to be done.
 
 # Example
 
