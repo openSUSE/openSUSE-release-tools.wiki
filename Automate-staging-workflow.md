@@ -44,7 +44,7 @@ After each command has been improved to the point where it can run in an automat
 - `osc staging freeze`
 - **`osc staging rebuild`**
 - **`osc staging adi --by-develproject`** (drop flag for Factory)
-- **`osc staging list --supersede``**
+- **`osc staging list --supersede`**
 - **`osc staging select --non-interactive --merge --try-strategies`**
 - `osc staging diagnose`
 
