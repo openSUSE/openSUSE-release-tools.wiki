@@ -42,3 +42,10 @@ After each command has been improved to the point where it can run in an automat
 - **`osc staging adi --by-develproject`** (drop flag for Factory)
 - **`osc staging select --non-interactive --merge --try-strategies`**
 - `osc staging diagnose`
+
+# Human intervention
+
+Aside from diagnosing and resolving issues there may be times when a human wishes to tell the automation to leave things along. For that there are two mechanisms:
+
+- **ignore request**: Any requests that need to be postponed should be marked ignored to avoid automated commands from considering them. Use `osc staging ignore -m "reason"` and `osc staging unselect -m "reason"`.
+- **ignore staging**: Remove the `splitter_info` information to avoid future merges. The tools will ignore non-empty stagings without `splitter_info`.
