@@ -16,4 +16,10 @@ osc staging select --try-strategies
 - KDE Applications 16.12.2 -> 16.12.3 is staged together via the `devel` strategy
 - variety of remaining packages group using `none` strategy
 
-If the command is run with `--merge` option future requests will also be merged into the appropriate stagings.
+If the command is run with `--merge` option future requests will also be merged into the appropriate stagings. The merge can be accomplished due to the information stored in staging project description about the strategy used. For example the KDE applications staging includes the following.
+
+```yaml
+splitter_info:
+  group: KDE:Applications
+  strategy: {name: devel}
+```
