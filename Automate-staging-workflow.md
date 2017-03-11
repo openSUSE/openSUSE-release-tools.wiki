@@ -23,3 +23,22 @@ splitter_info:
   group: KDE:Applications
   strategy: {name: devel}
 ```
+
+# Service
+
+After each command has been improved to the point where it can run in an automated fashion the plan is to run them all as part of a series of services. The commands in **bold** are currently running against Leap 42.3.
+
+## Daily
+
+- `./devel-project.py reviews --min-age 4 --remind`
+- `./devel-project.py requests --min-age 4 --remind`
+- **`osc staging unignore --cleanup`**
+
+## Regularly (15-30 min)
+
+- `osc staging accept`
+- `osc staging freeze`
+- **`osc staging rebuild`**
+- **`osc staging adi --by-develproject`** (drop flag for Factory)
+- **`osc staging select --non-interactive --merge --try-strategies`**
+- `osc staging diagnose`
