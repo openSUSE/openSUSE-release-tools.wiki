@@ -30,7 +30,7 @@ splitter_info:
 
 # Service
 
-After each command has been improved to the point where it can run in an automated fashion the plan is to run them all as part of a series of services. The commands in **bold** are currently running against Leap 42.3.
+After each command has been improved to the point where it can run in an automated fashion the plan is to run them all as part of a series of services. The commands in **bold** are currently running against Leap 42.3 and Factory.
 
 ## Daily
 
