@@ -34,8 +34,8 @@ After each command has been improved to the point where it can run in an automat
 
 ## Daily
 
-- `./devel-project.py reviews --min-age 4 --remind`
-- `./devel-project.py requests --min-age 4 --remind`
+- **`./devel-project.py reviews --min-age 4 --remind`**
+- **`./devel-project.py requests --min-age 4 --remind`**
 - **`osc staging unignore --cleanup`**
 
 ## Regularly (15-30 min)
