@@ -1,0 +1,43 @@
+This is a temporary page. The YaST Team at SUSE is trying to analyze and document the content of this repository. This is one of the working pages for that effort.
+
+## What's on the repository
+
+- osc-check_source.py
+  - OSC plugin
+  - Checks for usual mistakes and problems in the source packages submitted by users
+  - Documented at docs/check_source.asciidoc
+- check_source_in_factory.py
+  - Review bot
+  - Checks if the sources of a submission are either in Factory or a request for Factory with the same sources exist
+  - Documented at docs/factory-source.asciidoc
+- check_maintenance_incidents.py
+  - Review bot
+  - Handles maintenance incident requests
+  - Documented at docs/maintbot.asciidoc
+- metrics
+  - CLI tool
+  - Generate insightful metrics from relevant OBS and annotation data, based on InfluxDB and Grafana
+  - Documented at docs/metrics.md
+- origin-manager.py
+  - Review bot
+  - Keeps track of from what project a package originates, submit updates, review requests to detect origin changes, and enforce origin specific policies like adding appropriate reviews.
+  - Documented at docs/origin-manager.md
+- osc-origin.py
+  - OSC plugin
+  - Tools for working with origin information
+  - Documented at docs/origin-manager.md
+- pkglistgen.py
+  - CLI tool
+  - Generates and updates OBS products for openSUSE and SLE
+  - Documented at pkglistgen.md and docs/pkglistgen.md (both are different)
+- compare_pkglist.py
+  - OSC plugin
+  - Compares packages status between two project
+- osclib/stagingapi.py and many other files (is not isolated at all)
+  - OSC plugins
+  - Manages staging projects
+  - Documented at docs/staging.asciidoc and docs/testing.asciidoc
+- totest-manager.py
+  - CLI tool
+  - Manages the Factory snapshots
+  - Documented at docs/totest.asciidoc
