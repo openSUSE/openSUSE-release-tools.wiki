@@ -23,7 +23,7 @@ This is a temporary page. The YaST Team at SUSE is trying to analyze and documen
 |metrics | CLI tool | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/metrics.md[docs/metrics.md] | ??? | ???
 5+| Generates insightful metrics from relevant OBS and annotation data, based on InfluxDB and Grafana
 
-|metrics-access | CLI tool | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/metrics.md[docs/metrics.md] | ??? | ???
+|metrics-access | CLI tool | -- | ??? | ???
 5+| Ingests download.o.o Apache access logs and generate metrics
 
 |leaper | review bot | -- | ??? | ???
