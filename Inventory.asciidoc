@@ -53,6 +53,30 @@ This is a temporary page. The YaST Team at SUSE is trying to analyze and documen
 |staging-bot | review bot | -- | ??? | ???
 5+| Assists in management of staging projects
 
+|obs-operator | systemd service | -- | ??? | ???
+5+| Performs staging operations as a service instead of requiring
+the osc staging plugin to be utilized directly
+
 |totest-manager.py | CLI tool | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/totest.asciidoc[docs/totest.asciidoc] | ??? | ???
 5+| Manages the Factory snapshots
+
+|unmaintained.py | CLI tool | -- | ??? | ???
+5+| Finds unmaintained binaries sourced from SLE
+
+|sync-rebuild.py | CLI tool | -- | ??? | ???
+5+| Syncs openSUSE:Factory and openSUSE:Factory:Rebuild
+
+|bugowner.py | CLI tool | -- | ??? | ???
+5+| Manages bugowner information
+
+|bs_mirrorfull | CLI tool | -- | ??? | ???
+5+| Mirrors repos from build service
+
+|biarchtool.py | CLI tool | -- | ??? | ???
+5+| Manages biarch packages
+
+|build-fail-reminder.py | CLI tool | -- | ??? | ???
+5+| Sends e-mails about packages failing to build for a long time
+
+
 |============================
