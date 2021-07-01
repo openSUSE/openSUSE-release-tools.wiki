@@ -78,5 +78,10 @@ the osc staging plugin to be utilized directly
 |build-fail-reminder.py | CLI tool | -- | ??? | ???
 5+| Sends e-mails about packages failing to build for a long time
 
+|checknewer.py | CLI tool | -- | ??? | ???
+5+| Checks if all packages in a repo are newer than all other repos
+
+|check_tags_in_requests.py | review bot | -- | ??? | ???
+5+| Checks that a submit request has corrrect tags specified
 
 |============================
