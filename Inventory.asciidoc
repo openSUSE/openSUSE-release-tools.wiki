@@ -53,6 +53,9 @@ This is a temporary page. The YaST Team at SUSE is trying to analyze and documen
 |staging-bot | review bot | -- | ??? | ???
 5+| Assists in management of staging projects
 
+|status.py | osc plugin | -- | ??? | ???
+5+| Checks the status of the staging workflow bots
+
 |obs-operator | systemd service | -- | ??? | ???
 5+| Performs staging operations as a service instead of requiring
 the osc staging plugin to be utilized directly
@@ -96,7 +99,25 @@ the osc staging plugin to be utilized directly
 |issue-diff.py | osc plugin | -- | ??? | ???
 5+| Compares packages from a project against factory for differences in referenced issues and presents changes to allow whitelisting before creating bugzilla entries
 
+|k8s-secret.py | osc plugin | -- | ??? | ???
+5+| Applies kubernetes secrets for OSRT tool osc configuration
 
+|k8s-secret.py | osc plugin | -- | ??? | ???
+5+| Applies kubernetes secrets for OSRT tool osc configuration
 
+|legal-auto.py | review bot | -- | ??? | ???
+5+| Makes automatic legal reviews based on the legaldb API
+
+|obs-clone.py | osc plugin | -- | ??? | ???
+5+| Clones projects and dependencies between OBS instances
+
+|openqa-maintenance | review bot | -- | ??? | ???
+5+| OpenQA stuff, not sure about the details
+
+|requestfinder | CLI tool | -- | ??? | ???
+5+| Allows to retrieve requests from OBS with quite elaborated queries
+
+|scan_baselibs.py | osc plugin | -- | ??? | ???
+5+| Verifies 32bit binaries were imported properly towards a project
 
 |============================
