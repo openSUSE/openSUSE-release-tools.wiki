@@ -106,9 +106,6 @@ the osc staging plugin to be utilized directly
 |k8s-secret.py | osc plugin | -- | ??? | ???
 5+| Applies kubernetes secrets for OSRT tool osc configuration
 
-|k8s-secret.py | osc plugin | -- | ??? | ???
-5+| Applies kubernetes secrets for OSRT tool osc configuration
-
 |legal-auto.py | review bot | -- | ??? | ???
 5+| Makes automatic legal reviews based on the legaldb API
 
