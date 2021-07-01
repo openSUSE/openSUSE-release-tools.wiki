@@ -84,4 +84,19 @@ the osc staging plugin to be utilized directly
 |check_tags_in_requests.py | review bot | -- | ??? | ???
 5+| Checks that a submit request has corrrect tags specified
 
+|container_cleaner.py | CLI tool | -- | ??? | ???
+5+| Cleans up maintenance_release projects for containers 
+
+|deptool.py | CLI tool | -- | ??? | ???
+5+| Assists in debugging dependencies
+
+|fcc_submitter.py | osc plugin | -- | ??? | ???
+5+| Creates SR from FactoryCandidates to openSUSE Leap project for new build succeded packages
+
+|issue-diff.py | osc plugin | -- | ??? | ???
+5+| Compares packages from a project against factory for differences in referenced issues and presents changes to allow whitelisting before creating bugzilla entries
+
+
+
+
 |============================
