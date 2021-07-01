@@ -23,8 +23,14 @@ This is a temporary page. The YaST Team at SUSE is trying to analyze and documen
 |metrics | CLI tool | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/metrics.md[docs/metrics.md] | ??? | ???
 5+| Generates insightful metrics from relevant OBS and annotation data, based on InfluxDB and Grafana
 
+|metrics-access | CLI tool | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/metrics.md[docs/metrics.md] | ??? | ???
+5+| Ingests download.o.o Apache access logs and generate metrics
+
 |leaper | review bot | -- | ??? | ???
 5+| Implements Leap-style services for non-Factory projects (whatever that means)
+
+|repo-checker | review bot | -- | ??? | ???
+5+| Inspects built RPMs from stagings
 
 |origin-manager.py | review bot | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/origin-manager.md[docs/origin-manager.md] | ??? | ???
 5+| Keeps track of from what project a package originates, submit updates, review requests to detect origin changes, and enforce origin specific policies like adding appropriate reviews
