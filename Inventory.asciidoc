@@ -4,24 +4,43 @@ This is a temporary page. The YaST Team at SUSE is trying to analyze and documen
 
 |============================
 | *Name* | *Type* | *Documentation* | *Code status* | *Usage*
+
+|abichecker| Review bot | -- | ??? | ???
+5+| Checks ABI compatibility in OBS requests
+
+|announcer| CLI tools | https://github.com/openSUSE/openSUSE-release-tools/blob/master/factory-package-news/README.asciidoc[factory-package-news/README.asciidoc] | ??? | ???
+5+| Generates email diffs summaries to announce product releases
+
 |osc-check_source.py | osc plugin | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/check_source.asciidoc[docs/check_source.asciidoc] | ??? | ???
-5+| Checks for usual mistakes and problems in the source packages submitted by users |
-check_source_in_factory.py | review bot | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/factory-source.asciidoc[docs/factory-source.asciidoc] | ??? | ???
+5+| Checks for usual mistakes and problems in the source packages submitted by users. Used also as review bot that assigns reviews?
+
+|check_source_in_factory.py | review bot | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/factory-source.asciidoc[docs/factory-source.asciidoc] | ??? | ???
 5+| Checks if the sources of a submission are either in Factory or a request for Factory with the same sources exist
+
 |check_maintenance_incidents.py | review bot | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/maintbot.asciidoc[docs/maintbot.asciidoc] | ??? | ???
 5+| Handles maintenance incident requests
+
 |metrics | CLI tool | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/metrics.md[docs/metrics.md] | ??? | ???
 5+| Generates insightful metrics from relevant OBS and annotation data, based on InfluxDB and Grafana
+
+|leaper | review bot | -- | ??? | ???
+5+| Implements Leap-style services for non-Factory projects (whatever that means)
+
 |origin-manager.py | review bot | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/origin-manager.md[docs/origin-manager.md] | ??? | ???
 5+| Keeps track of from what project a package originates, submit updates, review requests to detect origin changes, and enforce origin specific policies like adding appropriate reviews
+
 |osc-origin.py | osc plugin | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/origin-manager.md[docs/origin-manager.md] | ??? | ???
 5+| Tools for working with origin information
+
 |pkglistgen.py | CLI tool | https://github.com/openSUSE/openSUSE-release-tools/blob/master/pkglistgen.md[pkglistgen.md] and https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/pkglistgen.md[docs/pkglistgen.md] | ??? | ???
 5+| Generates and updates OBS products for openSUSE and SLE
+
 |compare_pkglist.py| osc plugin | -- | ??? | ???
 5+| Compares packages status between two projects
+
 |Staging | osc plugins | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/staging.asciidoc[docs/staging.asciidoc] and https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/testing.asciidoc[docs/testing.asciidoc] | ??? | ???
 5+| Manages staging projects
+
 |totest-manager.py | CLI tool | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/totest.asciidoc[docs/totest.asciidoc] | ??? | ???
 5+| Manages the Factory snapshots
 |============================
