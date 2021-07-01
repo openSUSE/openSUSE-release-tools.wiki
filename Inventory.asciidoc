@@ -38,14 +38,20 @@ This is a temporary page. The YaST Team at SUSE is trying to analyze and documen
 |osc-origin.py | osc plugin | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/origin-manager.md[docs/origin-manager.md] | ??? | ???
 5+| Tools for working with origin information
 
+|osc-cycle.py | osc plugins | -- | ??? | ???
+5+| Helps with OBS cycles visualization
+
 |pkglistgen.py | CLI tool | https://github.com/openSUSE/openSUSE-release-tools/blob/master/pkglistgen.md[pkglistgen.md] and https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/pkglistgen.md[docs/pkglistgen.md] | ??? | ???
-5+| Generates and updates OBS products for openSUSE and SLE
+5+| Generates and updates OBS products for openSUSE and SLE. It generates package lists based on 000package-groups and puts them in 000product, resp 000release-packages
 
 |compare_pkglist.py| osc plugin | -- | ??? | ???
 5+| Compares packages status between two projects
 
 |Staging | osc plugins | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/staging.asciidoc[docs/staging.asciidoc] and https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/testing.asciidoc[docs/testing.asciidoc] | ??? | ???
 5+| Manages staging projects
+
+|staging-bot | review bot | -- | ??? | ???
+5+| Assists in management of staging projects
 
 |totest-manager.py | CLI tool | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/totest.asciidoc[docs/totest.asciidoc] | ??? | ???
 5+| Manages the Factory snapshots
