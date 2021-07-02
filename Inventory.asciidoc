@@ -3,7 +3,7 @@ This is a temporary page. The YaST Team at SUSE is trying to analyze and documen
 ## What's on the repository
 
 |============================
-| *Name* | *Type* | *Documentation* | *Code status* | *Usage*
+| *Name* | *Type* | *Documentation* | *CI status* | *Usage*
 
 |abichecker| Review bot | -- | No linters | ???
 5+| Checks ABI compatibility in OBS requests
