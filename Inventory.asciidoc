@@ -50,13 +50,7 @@ This is a temporary page. The YaST Team at SUSE is trying to analyze and documen
 |check_tags_in_requests.py | review bot | -- | ??? | gocd?
 5+| Checks that a submit request has corrrect tags specified
 
-|metrics | CLI tool | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/metrics.md[docs/metrics.md] | ??? | ???
-5+| Generates insightful metrics from relevant OBS and annotation data, based on InfluxDB and Grafana
-
-|metrics-access | CLI tool | -- | ??? | ???
-5+| Ingests download.o.o Apache access logs and generate metrics
-
-|repo-checker | review bot | -- | ??? | ???
+|repo-checker | review bot | -- | ??? | gocd?
 5+| Inspects built RPMs from stagings
 
 |osc-origin.py | osc plugin | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/origin-manager.md[docs/origin-manager.md] | ??? | ???
@@ -74,9 +68,24 @@ This is a temporary page. The YaST Team at SUSE is trying to analyze and documen
 |status.py | osc plugin | -- | ??? | ???
 5+| Checks the status of the staging workflow bots
 
+|fcc_submitter.py | osc plugin | -- | ??? | ???
+5+| Creates SR from FactoryCandidates to openSUSE Leap project for new build succeded packages
+
+|issue-diff.py | osc plugin | -- | ??? | ???
+5+| Compares packages from a project against factory for differences in referenced issues and presents changes to allow whitelisting before creating bugzilla entries
+
+|obs-clone.py | osc plugin | -- | ??? | ???
+5+| Clones projects and dependencies between OBS instances
+
 |obs-operator | systemd service | -- | ??? | ???
 5+| Performs staging operations as a service instead of requiring
 the osc staging plugin to be utilized directly
+
+|metrics | CLI tool | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/metrics.md[docs/metrics.md] | ??? | ???
+5+| Generates insightful metrics from relevant OBS and annotation data, based on InfluxDB and Grafana
+
+|metrics-access | CLI tool | -- | ??? | ???
+5+| Ingests download.o.o Apache access logs and generate metrics
 
 |totest-manager.py | CLI tool | https://github.com/openSUSE/openSUSE-release-tools/blob/master/ttm/README.md[ttm/README.md] | ??? | ???
 5+| Releases distribution snapshots to openQA and publishes if the result is positive.
@@ -104,15 +113,6 @@ the osc staging plugin to be utilized directly
 
 |deptool.py | CLI tool | -- | ??? | ???
 5+| Assists in debugging dependencies
-
-|fcc_submitter.py | osc plugin | -- | ??? | ???
-5+| Creates SR from FactoryCandidates to openSUSE Leap project for new build succeded packages
-
-|issue-diff.py | osc plugin | -- | ??? | ???
-5+| Compares packages from a project against factory for differences in referenced issues and presents changes to allow whitelisting before creating bugzilla entries
-
-|obs-clone.py | osc plugin | -- | ??? | ???
-5+| Clones projects and dependencies between OBS instances
 
 |requestfinder | CLI tool | -- | ??? | ???
 5+| Allows to retrieve requests from OBS with quite elaborated queries
