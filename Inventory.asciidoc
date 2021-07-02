@@ -5,20 +5,50 @@ This is a temporary page. The YaST Team at SUSE is trying to analyze and documen
 |============================
 | *Name* | *Type* | *Documentation* | *CI status* | *Usage*
 
-|abichecker| Review bot | -- | No linters | ???
-5+| Checks ABI compatibility in OBS requests
-
-|announcer| CLI tools | https://github.com/openSUSE/openSUSE-release-tools/blob/master/factory-package-news/README.asciidoc[factory-package-news/README.asciidoc] | ??? | ???
+|announcer| CLI tools | https://github.com/openSUSE/openSUSE-release-tools/blob/master/factory-package-news/README.asciidoc[factory-package-news/README.asciidoc] | ??? | Deployed at gocd
 5+| Generates email diffs summaries to announce product releases
 
-|osc-check_source.py | osc plugin | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/check_source.asciidoc[docs/check_source.asciidoc] | ??? | ???
+|check_maintenance_incidents.py | review bot | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/maintbot.asciidoc[docs/maintbot.asciidoc] | ??? | Deployed at gocd
+5+| Handles maintenance incident requests
+
+|leaper | review bot | -- | ??? | Deployed at gocd
+5+| Implements Leap-style services for non-Factory projects (whatever that means)
+
+|pkglistgen.py | CLI tool | https://github.com/openSUSE/openSUSE-release-tools/blob/master/pkglistgen.md[pkglistgen.md] and https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/pkglistgen.md[docs/pkglistgen.md] | ??? | Deployed at gocd
+5+| Generates and updates OBS products for openSUSE and SLE. It generates package lists based on 000package-groups and puts them in 000product, resp 000release-packages
+
+|origin-manager.py | review bot | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/origin-manager.md[docs/origin-manager.md] | ??? | Deployed at gocd
+5+| Keeps track of from what project a package originates, submit updates, review requests to detect origin changes, and enforce origin specific policies like adding appropriate reviews
+
+|staging-bot | review bot | -- | ??? | Deployed at gocd
+5+| Assists in management of staging projects
+
+|container_cleaner.py | CLI tool | -- | ??? | Deployed at gocd
+5+| Cleans up maintenance_release projects for containers
+
+|legal-auto.py | review bot | -- | ??? | Deployed at gocd
+5+| Makes automatic legal reviews based on the legaldb API
+
+|container_cleaner.py | CLI tool | -- | ??? | Deployed at gocd
+5+| Cleans up maintenance_release projects for containers 
+
+|check_tags_in_requests.py | review bot | -- | ??? | Deployed at gocd?
+5+| Checks that a submit request has corrrect tags specified
+
+|abichecker| Review bot | -- | No linters | Deployed at gocd?
+5+| Checks ABI compatibility in OBS requests
+
+|osc-check_source.py | osc plugin | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/check_source.asciidoc[docs/check_source.asciidoc] | ??? | Deployed at gocd?
 5+| Checks for usual mistakes and problems in the source packages submitted by users. Used also as review bot that assigns reviews?
 
-|check_source_in_factory.py | review bot | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/factory-source.asciidoc[docs/factory-source.asciidoc] | ??? | ???
+|check_source_in_factory.py | review bot | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/factory-source.asciidoc[docs/factory-source.asciidoc] | ??? | Deployed at gocd?
 5+| Checks if the sources of a submission are either in Factory or a request for Factory with the same sources exist
 
-|check_maintenance_incidents.py | review bot | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/maintbot.asciidoc[docs/maintbot.asciidoc] | ??? | ???
-5+| Handles maintenance incident requests
+|openqa-maintenance | review bot | -- | ??? | Deployed at gocd?
+5+| OpenQA stuff, not sure about the details
+
+|check_tags_in_requests.py | review bot | -- | ??? | Deployed at gocd?
+5+| Checks that a submit request has corrrect tags specified
 
 |metrics | CLI tool | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/metrics.md[docs/metrics.md] | ??? | ???
 5+| Generates insightful metrics from relevant OBS and annotation data, based on InfluxDB and Grafana
@@ -26,18 +56,8 @@ This is a temporary page. The YaST Team at SUSE is trying to analyze and documen
 |metrics-access | CLI tool | -- | ??? | ???
 5+| Ingests download.o.o Apache access logs and generate metrics
 
-|leaper | review bot | -- | ??? | ???
-5+| Implements Leap-style services for non-Factory projects (whatever that means)
-
 |repo-checker | review bot | -- | ??? | ???
 5+| Inspects built RPMs from stagings
-
-|origin-manager.py | review bot | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/origin-manager.md[docs/origin-manager.md] | ??? | ???
-5+| Keeps track of from what project a package originates, submit updates, review requests to detect origin changes, and enforce origin specific policies like adding appropriate reviews
-
-|manager_42.py | review bot | -- | ??? | Obsoleted by origin-manager?
-5+| Maintains 00Meta/lookup.yml
-
 
 |osc-origin.py | osc plugin | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/origin-manager.md[docs/origin-manager.md] | ??? | ???
 5+| Tools for working with origin information
@@ -45,17 +65,11 @@ This is a temporary page. The YaST Team at SUSE is trying to analyze and documen
 |osc-cycle.py | osc plugins | -- | ??? | ???
 5+| Helps with OBS cycles visualization
 
-|pkglistgen.py | CLI tool | https://github.com/openSUSE/openSUSE-release-tools/blob/master/pkglistgen.md[pkglistgen.md] and https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/pkglistgen.md[docs/pkglistgen.md] | ??? | ???
-5+| Generates and updates OBS products for openSUSE and SLE. It generates package lists based on 000package-groups and puts them in 000product, resp 000release-packages
-
 |compare_pkglist.py| osc plugin | -- | ??? | ???
 5+| Compares packages status between two projects
 
 |Staging | osc plugins | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/staging.asciidoc[docs/staging.asciidoc] and https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/testing.asciidoc[docs/testing.asciidoc] | ??? | ???
 5+| Manages staging projects
-
-|staging-bot | review bot | -- | ??? | ???
-5+| Assists in management of staging projects
 
 |status.py | osc plugin | -- | ??? | ???
 5+| Checks the status of the staging workflow bots
@@ -88,12 +102,6 @@ the osc staging plugin to be utilized directly
 |checknewer.py | CLI tool | -- | ??? | ???
 5+| Checks if all packages in a repo are newer than all other repos
 
-|check_tags_in_requests.py | review bot | -- | ??? | ???
-5+| Checks that a submit request has corrrect tags specified
-
-|container_cleaner.py | CLI tool | -- | ??? | ???
-5+| Cleans up maintenance_release projects for containers 
-
 |deptool.py | CLI tool | -- | ??? | ???
 5+| Assists in debugging dependencies
 
@@ -103,22 +111,19 @@ the osc staging plugin to be utilized directly
 |issue-diff.py | osc plugin | -- | ??? | ???
 5+| Compares packages from a project against factory for differences in referenced issues and presents changes to allow whitelisting before creating bugzilla entries
 
-|k8s-secret.py | osc plugin | -- | ??? | ???
-5+| Applies kubernetes secrets for OSRT tool osc configuration
-
-|legal-auto.py | review bot | -- | ??? | ???
-5+| Makes automatic legal reviews based on the legaldb API
-
 |obs-clone.py | osc plugin | -- | ??? | ???
 5+| Clones projects and dependencies between OBS instances
-
-|openqa-maintenance | review bot | -- | ??? | ???
-5+| OpenQA stuff, not sure about the details
 
 |requestfinder | CLI tool | -- | ??? | ???
 5+| Allows to retrieve requests from OBS with quite elaborated queries
 
 |scan_baselibs.py | osc plugin | -- | ??? | ???
 5+| Verifies 32bit binaries were imported properly towards a project
+
+|manager_42.py | review bot | -- | ??? | Obsoleted by origin-manager?
+5+| Maintains 00Meta/lookup.yml
+
+|k8s-secret.py | osc plugin | -- | ??? | Likely unused
+5+| Applies kubernetes secrets for OSRT tool osc configuration
 
 |============================
