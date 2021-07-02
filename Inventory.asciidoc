@@ -64,8 +64,8 @@ This is a temporary page. The YaST Team at SUSE is trying to analyze and documen
 5+| Performs staging operations as a service instead of requiring
 the osc staging plugin to be utilized directly
 
-|totest-manager.py | CLI tool | https://github.com/openSUSE/openSUSE-release-tools/blob/master/docs/totest.asciidoc[docs/totest.asciidoc] | ??? | ???
-5+| Manages the Factory snapshots
+|totest-manager.py | CLI tool | https://github.com/openSUSE/openSUSE-release-tools/blob/master/ttm/README.md[ttm/README.md] | ??? | ???
+5+| Releases distribution snapshots to openQA and publishes if the result is positive.
 
 |unmaintained.py | CLI tool | -- | ??? | ???
 5+| Finds unmaintained binaries sourced from SLE
