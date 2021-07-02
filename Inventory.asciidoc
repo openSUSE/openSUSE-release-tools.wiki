@@ -5,7 +5,7 @@ This is a temporary page. The YaST Team at SUSE is trying to analyze and documen
 |============================
 | *Name* | *Type* | *Documentation* | *Code status* | *Usage*
 
-|abichecker| Review bot | -- | ??? | ???
+|abichecker| Review bot | -- | No linters | ???
 5+| Checks ABI compatibility in OBS requests
 
 |announcer| CLI tools | https://github.com/openSUSE/openSUSE-release-tools/blob/master/factory-package-news/README.asciidoc[factory-package-news/README.asciidoc] | ??? | ???
